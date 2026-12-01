@@ -1,17 +1,22 @@
 - layout: left
   company: United States Senate - Sergeant at Arms
   link: https://www.senate.gov/about/officers-staff/sergeant-at-arms.htm
-  job_title: Systems Engineer
-  dates: March 2021 - Present
+  job_title: Senior Technology Solutions Specialist
+  dates: December 2026 - Present
   description: |
     Washington, D.C.
 
-    - Designed and implemented a Change Request project through development to production to increase the complexity of default passwords programmatically, reducing the SAA's vulnerability while maintaining readable default passwords for staff.
-    - Led team members through organization, execution, and coordination with other teams to lift and shift an entire backup system during a datacenter move ensuring it came back online without issue in a timely manner.
-    - Architected and deployed an enterprise backup system to replace the older system ensuring the SAA has a modern backup solution to protect a wide variety of systems.
-    - Trained an apprentice team member to take over responsibilities for an enterprise backup system seeing them to full systems engineer within one year.
-    - Troubleshot a complex Windows server issue where Senate office staff lost access to all file shares. Resolved it through log investigation and registry manipulation after a faulty update restoring access for staffers.
-    - Communicated and coordinated a new process with a Senate office to retrieve their old data when retiring by using remote copy methods to avoid physical contact and save time during the pandemic.
+    - Research, evaluate, and deploy solutions for Senate business needs.
+
+- layout: left
+  company: United States Senate - Sergeant at Arms
+  link: https://www.senate.gov/about/officers-staff/sergeant-at-arms.htm
+  job_title: Technology Solutions Specialist
+  dates: May 2024 - December 2026
+  description: |
+    Washington, D.C.
+
+    - Research, evaluate, and deploy solutions for Senate business needs.
 
 - layout: left
   company: United States Senate - Sergeant at Arms
